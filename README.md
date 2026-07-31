@@ -1,5 +1,5 @@
-# legendary-octo-funicular
-Placement Prediction Using Linear Regression
+#Placement Prediction Using Linear Regression
+
 🎓 Placement Prediction Using Linear Regression
 📌 Project Overview
 
